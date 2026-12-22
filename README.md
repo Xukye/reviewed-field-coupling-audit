@@ -6,6 +6,12 @@ This package reproduces the tables, the heatmap figure, and the numbers reported
 
 It contains extracted case-level fields, legal database citation identifiers, prompt templates, raw model responses, parsed numeric outputs, recomputation scripts, and generated tables and figures. It does not redistribute judgment texts or claim texts (see `DATA_STATEMENT.md`).
 
+Zhuang Yao. Published in *Legal Knowledge and Information Systems* (JURIX 2026), Frontiers in Artificial Intelligence and Applications, vol. 436, IOS Press, pp. 784–796. Open access, CC BY-NC 4.0.
+
+- Paper: https://ebooks.iospress.nl/volumearticle/82509
+- DOI: [10.3233/FAIA261445](https://doi.org/10.3233/FAIA261445)
+- Poster: [poster/JURIX2026_poster.pdf](poster/JURIX2026_poster.pdf)
+
 ## Contents
 
 Data:
