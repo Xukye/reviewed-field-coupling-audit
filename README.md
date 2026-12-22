@@ -10,7 +10,7 @@ Zhuang Yao. Published in *Legal Knowledge and Information Systems* (JURIX 2026),
 
 - Paper: https://ebooks.iospress.nl/volumearticle/82509
 - DOI: [10.3233/FAIA261445](https://doi.org/10.3233/FAIA261445)
-- Poster: [poster/JURIX2026_poster.pdf](poster/JURIX2026_poster.pdf)
+- Poster: [poster/JURIX2026_poster.png](poster/JURIX2026_poster.png)
 
 ## Contents
 
